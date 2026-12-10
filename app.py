@@ -6,8 +6,8 @@ from database import load, save
 from scraper import scrape
 
 # ===== À REMPLACER par les liens de tes formulaires =====
-KOBO_URL = "https://ee.kobotoolbox.org/x/REMPLACER"
-GOOGLE_URL = "https://docs.google.com/forms/d/e/REMPLACER/viewform"
+KOBO_URL = "https://ee.kobotoolbox.org/x/ZydA93G4"
+GOOGLE_URL = "https://docs.google.com/forms/d/e/1FAIpQLScaCIHyjDCM2Wcku0mAOLhwNmJm2M0_zGx-zl5j21BkIRwoFQ/viewform?usp=dialog"
 
 SOURCES = {"Dakar-Auto": "dakar_auto", "Gaaraas": "gaaraas"}
 
