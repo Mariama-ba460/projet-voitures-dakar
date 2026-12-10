@@ -1,0 +1,62 @@
+{
+ "_id": "dakar_auto",
+ "startUrl": [
+  "https://dakar-auto.com/senegal/voitures-4?&page=[1-100]"
+ ],
+ "selectors": [
+  {
+   "id": "annonce",
+   "type": "SelectorElement",
+   "parentSelectors": [
+    "_root"
+   ],
+   "selector": "div.listing-card",
+   "multiple": true
+  },
+  {
+   "id": "titre",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "h2 a",
+   "multiple": false
+  },
+  {
+   "id": "entete",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "div.listing-card__header__content",
+   "multiple": false
+  },
+  {
+   "id": "details",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "div.listing-card__details.mb-2",
+   "multiple": false
+  },
+  {
+   "id": "vendeur",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "p.time-author.m-0",
+   "multiple": false
+  },
+  {
+   "id": "image",
+   "type": "SelectorImage",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "img",
+   "multiple": false
+  }
+ ]
+}
